@@ -10,12 +10,12 @@
 
 * git clone
 ```
-workspace/> git clone _your-git-url_
+workspace/> git clone [https://github.com/yourname/nodejs-blog.git]
 ```
 
 * go to your project folder
 ```
-workspace/> cd your-project
+workspace/> cd nodejs-blog
 ```
 
 * generate express project 
