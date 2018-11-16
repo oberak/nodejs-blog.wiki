@@ -19,15 +19,22 @@ workspace/> cd nodejs-blog
 
 * generate express project 
 ```
-your-project/> express --view=ejs
+nodejs-blog/> express --view=ejs
   destination is not empty, continue? [y/N] --> Y
 ```
 
 * install modules
 ```
-your-project/> npm i # or yarn
+nodejs-blog/> npm i # or yarn
 ```
 
 * run Atom & add project folder
 
+* run project
+```
+nodejs-blog/> npm start
+
+* open web browser and visit
+
+http://localhost:3000/
 
