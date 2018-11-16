@@ -10,7 +10,7 @@
 
 * git clone
 ```
-workspace/> git clone your-git-url
+workspace/> git clone _your-git-url_
 ```
 
 * go to your project folder
