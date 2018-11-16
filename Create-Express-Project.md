@@ -17,11 +17,13 @@ workspace/> cd your-project
 ```
 your-project/> express --view=ejs
   destination is not empty, continue? [y/N] --> Y
+```
 
 * install modules
 ```
 your-project/> yarn # or npm i
 ```
+
 * run Atom & add project folder
 
 
