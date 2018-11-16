@@ -2,7 +2,6 @@
 ```
 /> npm -g express-generator nodemon
 ```
-
 * go to workspace folder on Command Prompt
 ```
 /> cd workspace
