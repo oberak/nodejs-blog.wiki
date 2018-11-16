@@ -33,7 +33,7 @@ nodejs-blog/> npm i # or yarn
 * run project
 ```
 nodejs-blog/> npm start
-
+```
 * open web browser and visit
-[http://localhost:3000/](http://localhost:3000/)
+http://localhost:3000
 
