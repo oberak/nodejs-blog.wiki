@@ -1,3 +1,6 @@
+* Install express-generator && nodemon
+/> npm -g express-generator nodemon
+
 * go to workspace folder on Command Prompt
 ```
 /> cd workspace
@@ -21,7 +24,7 @@ your-project/> express --view=ejs
 
 * install modules
 ```
-your-project/> yarn # or npm i
+your-project/> npm i # or yarn
 ```
 
 * run Atom & add project folder
