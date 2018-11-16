@@ -34,6 +34,6 @@ http://localhost:3000
 ```javascript
   "scripts": {
     "start": "node ./bin/www",
-    "dev": "nodemon ./bin/www" // <- here
+    "dev": "nodemon -e .ejs,.js ./bin/www" // <- here
   },
 ```
